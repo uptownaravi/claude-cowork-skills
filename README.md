@@ -52,7 +52,6 @@ Instructions for what Claude should do when this skill is activated...
 Package it into a `.skill` file using the skill-creator skill (available in Cowork), or zip the folder and rename to `.skill`.
 
 ---
-
 ## Built by
 
-[Harish Aravindan](https://uptownlabs.in) — building in public from India. Follow the build on [LinkedIn](https://linkedin.com/in/harisharavindan).
+[Harish Aravindan](https://harisharavindan.com) — building from India. Follow on [LinkedIn](https://linkedin.com/in/harish-aravindan).
