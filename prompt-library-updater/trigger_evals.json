@@ -1,0 +1,22 @@
+[
+  {"query": "update the @promtpLibrary.md using the screenshots in /sessions/beautiful-gallant-fermi/mnt/uptownlabs/screenshots", "should_trigger": true},
+  {"query": "I saved about 15 new Instagram screenshots of AI prompt tips to my screenshots folder — add them all to my prompt library please", "should_trigger": true},
+  {"query": "new screenshots are in the screenshots folder, process them and update the library", "should_trigger": true},
+  {"query": "can you go through the screenshots I took this week and add any prompts you find to promtpLibrary.md", "should_trigger": true},
+  {"query": "i've been collecting instagram posts from godofprompt and artificialzone, can you add them to my prompt collection", "should_trigger": true},
+  {"query": "there are 20 new screenshots of AI prompt tips in my screenshots folder, catalogue them", "should_trigger": true},
+  {"query": "update my prompt library from the latest batch of screenshots I saved", "should_trigger": true},
+  {"query": "I screenshotted a bunch of @unfoldedai posts about Claude Code tips — add them to the library", "should_trigger": true},
+  {"query": "add the screenshots from March 16-18 to my AI prompts markdown file", "should_trigger": true},
+  {"query": "process my new AI prompt screenshots and sort them into the right sections of the library", "should_trigger": true},
+  {"query": "summarize the PDF I uploaded", "should_trigger": false},
+  {"query": "create a new PowerPoint presentation about our Q1 marketing results", "should_trigger": false},
+  {"query": "I have some screenshots of bugs in my React app, can you help me debug them?", "should_trigger": false},
+  {"query": "take a screenshot of my browser and add it to the report", "should_trigger": false},
+  {"query": "write a blog post about the top 10 AI prompts for content creators", "should_trigger": false},
+  {"query": "I have screenshots of my competitor's website pricing page — analyze them", "should_trigger": false},
+  {"query": "can you look through my downloads folder and organize the image files", "should_trigger": false},
+  {"query": "convert my notes about AI prompts into a Word document", "should_trigger": false},
+  {"query": "i have a folder of screenshots from my phone, can you rename them by date?", "should_trigger": false},
+  {"query": "search the web for the best ChatGPT prompts for marketing and save them somewhere", "should_trigger": false}
+]

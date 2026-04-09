@@ -1,0 +1,75 @@
+{
+  "skill_name": "prompt-library-updater",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "update the @promtpLibrary.md using the screenshots in /sessions/beautiful-gallant-fermi/mnt/uptownlabs/screenshots",
+      "expected_output": "Updated promtpLibrary.md file with new prompts extracted from all screenshots in the folder, properly categorized into existing sections, with sources table and metadata updated.",
+      "files": [
+        "/sessions/beautiful-gallant-fermi/mnt/uptownlabs/promtpLibrary.md",
+        "/sessions/beautiful-gallant-fermi/mnt/uptownlabs/screenshots/"
+      ],
+      "assertions": [
+        {
+          "name": "new_sections_in_toc",
+          "description": "Table of Contents includes new sections (15 and 16) added during this session"
+        },
+        {
+          "name": "flight_prompts_present",
+          "description": "Section 15 Flight & Travel Hacking Prompts exists and contains Geo-Pricing Bypass prompt"
+        },
+        {
+          "name": "brand_building_prompts_present",
+          "description": "Section 16 Claude Cowork Brand Building Prompts exists and contains Visual Identity Director prompt"
+        },
+        {
+          "name": "new_creators_in_sources",
+          "description": "Sources table includes @artificialzone and @firstprinciplesconsult"
+        },
+        {
+          "name": "last_updated_date_current",
+          "description": "Last updated line reflects a March 2026 date"
+        },
+        {
+          "name": "logo_prompt_in_design_section",
+          "description": "Section 10 contains the Advanced Logo Concept Generator prompt from @godofprompt"
+        },
+        {
+          "name": "prompt_anatomy_in_section1",
+          "description": "Section 1 contains The Anatomy of a Claude Prompt with the 6 elements (Role, Task, Context, Reasoning, Stop Conditions, Output)"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "I saved new Instagram screenshots about AI prompts to /sessions/beautiful-gallant-fermi/mnt/uptownlabs/screenshots — can you add them to my prompt library at /sessions/beautiful-gallant-fermi/mnt/uptownlabs/promtpLibrary.md?",
+      "expected_output": "Updated promtpLibrary.md with new prompt content from the screenshots, including proper section placement and updated metadata.",
+      "files": [
+        "/sessions/beautiful-gallant-fermi/mnt/uptownlabs/promtpLibrary.md",
+        "/sessions/beautiful-gallant-fermi/mnt/uptownlabs/screenshots/"
+      ],
+      "assertions": [
+        {
+          "name": "file_is_valid_markdown",
+          "description": "Output file is valid Markdown with section headers (## and ###)"
+        },
+        {
+          "name": "table_of_contents_present",
+          "description": "Table of Contents section exists at the top"
+        },
+        {
+          "name": "sources_table_present",
+          "description": "Sources & Creators table present at the bottom of the file"
+        },
+        {
+          "name": "master_claude_code_guide_present",
+          "description": "Content from the Master Claude Code infographic (by Aakash Gupta) is included in Section 11"
+        },
+        {
+          "name": "no_duplicate_headings",
+          "description": "No prompt heading appears more than once in the file"
+        }
+      ]
+    }
+  ]
+}

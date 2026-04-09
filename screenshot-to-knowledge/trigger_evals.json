@@ -1,0 +1,22 @@
+[
+  {"query": "I have a folder of screenshots from our product research session, can you turn them into a structured notes file at ~/research/notes.md", "should_trigger": true},
+  {"query": "process the screenshots in /downloads/meeting-jan-15/ and save a summary to meeting-notes.md", "should_trigger": true},
+  {"query": "I screenshotted a bunch of competitor pricing pages — extract the pricing data into a comparison doc", "should_trigger": true},
+  {"query": "turn my screenshots into a knowledge base file", "should_trigger": true},
+  {"query": "I have 30 screenshots of recipes from Instagram, save them to recipes.md", "should_trigger": true},
+  {"query": "extract content from screenshots into a reference document", "should_trigger": true},
+  {"query": "screenshots to markdown — I have UI mockups I want documented", "should_trigger": true},
+  {"query": "I saved some whiteboard photos from our planning session, build a structured doc from them", "should_trigger": true},
+  {"query": "catalogue my screenshots into notes.md — they're in ~/Desktop/research/", "should_trigger": true},
+  {"query": "I have a folder of screenshots from a tutorial series, create a step-by-step guide from them", "should_trigger": true},
+  {"query": "write me a blog post about competitor analysis", "should_trigger": false},
+  {"query": "what's the best way to organize my notes?", "should_trigger": false},
+  {"query": "can you take a screenshot of this website?", "should_trigger": false},
+  {"query": "summarize this PDF I uploaded", "should_trigger": false},
+  {"query": "create a PowerPoint from these bullet points", "should_trigger": false},
+  {"query": "update my prompt library from the latest batch of AI screenshots", "should_trigger": false},
+  {"query": "I have images of my product's UI — describe what you see", "should_trigger": false},
+  {"query": "rename all my screenshots to have a date prefix", "should_trigger": false},
+  {"query": "what tools are good for taking screenshots on Mac?", "should_trigger": false},
+  {"query": "convert my notes.md into a Word document", "should_trigger": false}
+]

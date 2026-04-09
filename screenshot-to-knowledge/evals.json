@@ -1,0 +1,79 @@
+[
+  {
+    "id": "eval-1-new-file",
+    "description": "Creates a new knowledge file from screenshots when no output file exists",
+    "prompt": "I have screenshots of competitor SaaS pricing pages in /tmp/test-screenshots/. Create a knowledge file at /tmp/competitor-pricing.md from them.",
+    "setup": {
+      "note": "Place 2-4 screenshot images (PNG or JPG) of SaaS pricing pages into /tmp/test-screenshots/ before running. Any pricing screenshots work — competitor websites, app store listings, etc."
+    },
+    "assertions": [
+      {
+        "id": "creates-output-file",
+        "text": "Creates the output file at the specified path",
+        "type": "file_exists",
+        "target": "/tmp/competitor-pricing.md"
+      },
+      {
+        "id": "has-title",
+        "text": "Output file has a top-level # title",
+        "type": "file_contains",
+        "target": "/tmp/competitor-pricing.md",
+        "pattern": "^# "
+      },
+      {
+        "id": "has-sections",
+        "text": "Output file has ## section headers organizing the content",
+        "type": "file_contains",
+        "target": "/tmp/competitor-pricing.md",
+        "pattern": "^## "
+      },
+      {
+        "id": "has-metadata-line",
+        "text": "Output file ends with a last-updated metadata line",
+        "type": "file_contains",
+        "target": "/tmp/competitor-pricing.md",
+        "pattern": "Last updated:"
+      },
+      {
+        "id": "reports-count",
+        "text": "Response tells the user how many screenshots were processed",
+        "type": "response_contains",
+        "pattern": "screenshot"
+      }
+    ]
+  },
+  {
+    "id": "eval-2-update-existing",
+    "description": "Updates an existing knowledge file, preserving structure and deduplicating",
+    "prompt": "Process the screenshots in /tmp/test-screenshots/ and add any new content to /tmp/existing-notes.md",
+    "setup": {
+      "note": "Place 2-4 screenshot images in /tmp/test-screenshots/ and create /tmp/existing-notes.md with at least one ## section and a few entries. The eval verifies new content is added without overwriting what's already there."
+    },
+    "assertions": [
+      {
+        "id": "preserves-existing-content",
+        "text": "Existing content in the file is preserved",
+        "type": "behavior",
+        "description": "The existing sections and entries in the file should still be present after the update"
+      },
+      {
+        "id": "updates-metadata",
+        "text": "Updates the last-updated line if one exists",
+        "type": "behavior",
+        "description": "If the file had a last-updated line, it should reflect the new date"
+      },
+      {
+        "id": "reports-duplicates",
+        "text": "Tells the user if any content was skipped as duplicate",
+        "type": "behavior",
+        "description": "If screenshots contained content already in the file, the summary should mention skipped/duplicate items"
+      },
+      {
+        "id": "follows-existing-format",
+        "text": "New content follows the same formatting conventions as existing content",
+        "type": "behavior",
+        "description": "Headers, bullet styles, italic/bold conventions should match the pre-existing file format"
+      }
+    ]
+  }
+]
